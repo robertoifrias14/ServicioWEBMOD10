@@ -1,0 +1,45 @@
+body {
+	background: url(images/1.jpg);
+	background-size: cover;
+	background-attachment: fixed;
+  	font-family: Arial, sans-serif;
+ 
+  text-align: center;
+  margin-top: 100px;
+}
+
+.container {
+
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+#resultado {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.correcta {
+  color: green;
+}
+
+.incorrecta {
+  color: red;
+}
